@@ -6,4 +6,4 @@ Welcome to the Petta wiki!
 * Wireframes
 * [Technologies](https://github.com/LuuuFan/petta/wiki/Technologies)
 * Timeline
-* Bonus features
+* [Bonus Features](https://github.com/LuuuFan/petta/wiki/Bonus-Features)
