@@ -7,10 +7,10 @@ This project will be implemented with the following technologies:
 File structure:
 * data/
 * lib/
-** entry.js: combined all the script in this folder and invoke them
-** year.js: draw the year bar chart
-** month.js: draw the month bar chart
-** breed.js: draw the different breed sunbrust chart
-** map.js (bonus): draw the track of breeder for pets
+  * entry.js: combined all the script in this folder and invoke them
+  * year.js: draw the year bar chart
+  * month.js: draw the month bar chart
+  * breed.js: draw the different breed sunbrust chart
+  * map.js (bonus): draw the track of breeder for pets
 * application.css
 * index.html
