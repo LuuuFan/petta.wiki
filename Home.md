@@ -4,6 +4,6 @@ Welcome to the Petta wiki!
 * [Overview](https://github.com/LuuuFan/petta/wiki/Overview)
 * [MVP](https://github.com/LuuuFan/petta/wiki/Overview)
 * Wireframes
-* Technologies
+* [Technologies](https://github.com/LuuuFan/petta/wiki/Technologies)
 * Timeline
 * Bonus features
